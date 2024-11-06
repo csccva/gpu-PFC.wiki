@@ -1,4 +1,6 @@
-Here are some instructions about installing cuda with appropriate gcc version on laptops. It is done via spack which a package manager for hpc systems. The instructions are something I tested on Mahto and  pc in out offices. In the end you will have something similar to mahti with modules:
+Here are some instructions about installing cuda with appropriate gcc version on laptops. It is done via spack which a package manager for hpc systems. The instructions are something I tested on Mahti and some  pc in out offices. In the end you will have something similar to mahti with modules.
+
+In order to check if the Nvidia driver is correctly installed run **nvidia-smi**. Check that the output make sense. Also check the maximum cuda version supported. This is the highest version that can be installed via spack. 
 
 ## Module installation:
 
@@ -39,7 +41,7 @@ Now starts the installation
 ```
 spack install gcc@11.4.0 # Install the appropriate compiler
 
-spack load gcc@11.4.0 # Make the compiler visible 
+spack load gcc@11.4.0 # Make the compiler visible for spack
 
 spack compiler find # Add the gcc v11.4.0 to spack
 ```
