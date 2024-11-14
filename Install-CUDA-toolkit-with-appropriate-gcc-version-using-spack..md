@@ -45,7 +45,7 @@ spack load gcc@11.4.0 # Make the compiler visible for spack
 
 spack compiler find # Add the gcc v11.4.0 to spack
 ```
-If everything worked we now have the new gcc compiler set for cuda. If something gails one can try different version, 11.2 or 10.4 for example.
+If everything worked we now have the new gcc compiler set for cuda. If something fails one can try different version, 11.2 or 10.4 for example.
 
 Finally install CUDA using the new gcc compiler:
 ```
