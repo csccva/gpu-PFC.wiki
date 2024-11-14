@@ -13,6 +13,8 @@ source /etc/profile.d/modules.sh
 Now the command *module* is available,
 ## Installation
 
+**Huom!** Before starting please make sure that there are both `g++` and `gcc` compilers present on your system. Both are needed to initialize `spack`.  
+
 Next with spack everything else is installed. This process will download the source code compile the applications. It can take a few hours for some:
 Start with getting **spack**:
 ```
